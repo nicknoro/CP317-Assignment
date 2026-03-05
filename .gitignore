@@ -1,0 +1,17 @@
+# Compiled Java class files
+*.class
+
+# Output file generated at runtime
+GradeReport.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.eclipse
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
